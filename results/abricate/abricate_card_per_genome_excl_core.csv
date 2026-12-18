@@ -1,0 +1,21 @@
+Assembly accession,Reference,Distinct genes (excl. 11 core),Total hits (excl. 11 core),Genes
+GCA_003574255.1,,21,23,AAC(6')-Ib10; APH(3')-VIa; BRP(MBL); CTX-M-15; NDM-1; OXA-1; OXA-9; SAT-2; SHV-106; TEM-150; aadA; aadA2; armA; dfrA1; dfrA12; mphE; msrE; oqxA; oqxB; qacEdelta1; sul1
+GCA_003574275.1,,21,23,AAC(6')-Ib10; APH(3')-VIa; BRP(MBL); CTX-M-15; NDM-1; OXA-1; OXA-9; SAT-2; SHV-106; TEM-150; aadA; aadA2; armA; dfrA1; dfrA12; mphE; msrE; oqxA; oqxB; qacEdelta1; sul1
+GCA_006364295.1,,4,4,CrcB; SHV-187; oqxA; oqxB
+GCA_011045595.1,,31,75,AAC(3)-IId; AAC(3)-IVa; AAC(6')-Ib10; APH(3'')-Ib; APH(3')-Ia; APH(4)-Ia; APH(6)-Id; BRP(MBL); CTX-M-65; EreA; FosA3; Mrx; NDM-3; OXA-1; SHV-187; TEM-1; aadA16; aadA2; arr-3; catB3; dfrA12; dfrA27; dfrA32; floR; mphA; oqxA; oqxB; qacEdelta1; sul1; sul2; tet(C)
+GCA_011066505.1,,13,13,CTX-M-65; FosA3; KPC-2; SHV-12; SHV-187; TEM-1; aadA2; catII_from_Escherichia_coli_K-12; mphE; oqxA; oqxB; qacEdelta1; rmtB
+GCA_018128465.1,,25,28,AAC(3)-IId; AAC(3)-IIe; AAC(6')-Ib10; BRP(MBL); CMY-59; CTX-M-15; NDM-1; OXA-1; OXA-10; SHV-182; TEM-1; aadA; armA; arr-2; catA1; cmlA5; dfrA1; dfrA14; mphE; msrE; oqxA; oqxB; qacEdelta1; sul1; tet(A)
+GCA_019823915.1,,22,23,AAC(3)-IIe; AAC(6')-Ib10; APH(3'')-Ib; APH(6)-Id; CTX-M-15; CTX-M-65; FosA3; KPC-2; OXA-1; QnrB17; SHV-12; SHV-187; TEM-1; aadA2; catII_from_Escherichia_coli_K-12; dfrA14; oqxA; oqxB; qacEdelta1; rmtB; sul2; tet(A)
+GCA_019927345.2,,9,9,AAC(6')-Ib10; CTX-M-15; OXA-1; OXA-48; QnrS1; SHV-182; catA1; oqxA; oqxB
+GCA_020911805.1,,3,3,SHV-190; oqxA; oqxB
+GCA_022699345.1,,19,33,AAC(6')-Ib10; CTX-M-15; OXA-1; OXA-232; SAT-2; SHV-106; TEM-150; aadA2; armA; dfrA1; dfrA12; dfrA14; mphE; msrE; oqxA; oqxB; qacEdelta1; sul1; tet(D)
+GCA_030845935.1,,15,17,AAC(3)-IIe; APH(3'')-Ib; APH(6)-Id; CMY-59; SHV-12; SHV-187; TEM-1; dfrA30; floR; oqxA; oqxB; qacE; sul2; tet(A); tet(B)
+GCA_043187905.1,,4,4,CTX-M-65; KPC-230; SHV-12; SHV-182
+GCA_046619595.1,,3,3,SHV-190; oqxA; oqxB
+GCA_048961795.1,,15,16,AAC(6')-Ib10; APH(3'')-Ib; APH(6)-Id; CTX-M-15; KPC-2; OXA-1; QnrB17; SHV-106; SHV-182; TEM-1; dfrA14; oqxA; oqxB; sul2; tet(A)
+GCA_048969025.1,,16,18,AAC(3)-IIe; AAC(6')-Ib10; APH(3'')-Ib; APH(6)-Id; CTX-M-15; KPC-2; OXA-1; QnrB17; SHV-106; SHV-182; TEM-1; dfrA14; oqxA; oqxB; sul2; tet(A)
+GCA_048969535.1,,16,17,AAC(3)-IIe; AAC(6')-Ib10; APH(3'')-Ib; APH(6)-Id; CTX-M-15; KPC-2; OXA-1; QnrB17; SHV-106; SHV-182; TEM-1; dfrA14; oqxA; oqxB; sul2; tet(A)
+GCA_050156185.1,,26,35,AAC(6')-Ib10; APH(3')-Ia; CTX-M-15; CTX-M-65; DHA-1; FosA3; KPC-2; Mrx; OXA-1; QnrB4; SHV-119; SHV-12; SHV-182; TEM-1; aadA2; armA; dfrA12; mphA; mphE; msrE; oqxA; oqxB; qacEdelta1; rmtB; sul1; tet(A)
+GCA_057220915.1,,16,20,ANT(2'')-Ia; APH(3'')-Ib; APH(6)-Id; KPC-2; LAP-2; QnrS1; SHV-12; SHV-187; TEM-1; aadA2; cmlA4; dfrA1; qacEdelta1; qacL; sul1; tet(A)
+GCA_984572925.1,,19,20,AAC(3)-IVa; APH(3'')-Ib; APH(4)-Ia; APH(6)-Id; CTX-M-15; OXA-1; QnrB17; SHV-182; TEM-1; aadA; aadA2; cmlA1; dfrA14; oqxA; oqxB; qacL; sul2; sul3; tet(A)
+GCA_000240185.2,NCBI RefSeq reference (HS11286),13,16,APH(3'')-Ib; APH(6)-Id; CTX-M-14; KPC-2; SHV-182; TEM-1; aadA2; cmlA9; dfrA12; qacEdelta1; rmtB; sul2; tet(G)
