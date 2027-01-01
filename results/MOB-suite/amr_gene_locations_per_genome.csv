@@ -1,0 +1,21 @@
+Assembly accession,Reference,MOB-suite plasmid contigs,Non-core gene hits,Plasmid,Plasmid (per NCBI contig name),Chromosome (contig carries plasmid replicon markers),Chromosome (no plasmid markers),Genes on plasmid-called contigs
+GCA_000240185.2,NCBI RefSeq reference (HS11286),5,16,15,0,0,1,APH(3'')-Ib; APH(6)-Id; CTX-M-14; KPC-2; TEM-1; aadA2; cmlA9; dfrA12; qacEdelta1; rmtB; sul2; tet(G)
+GCA_003574255.1,,2,23,5,0,18,0,AAC(6')-Ib10; CTX-M-15; OXA-9; TEM-150; aadA
+GCA_003574275.1,,2,23,5,0,18,0,AAC(6')-Ib10; CTX-M-15; OXA-9; TEM-150; aadA
+GCA_006364295.1,,4,4,0,0,0,4,
+GCA_011045595.1,,0,75,0,0,75,0,
+GCA_011066505.1,,3,13,7,0,6,0,CTX-M-65; FosA3; KPC-2; SHV-12; TEM-1; catII_from_Escherichia_coli_K-12; rmtB
+GCA_018128465.1,,3,28,20,0,8,0,AAC(3)-IIe; AAC(6')-Ib10; CMY-59; CTX-M-15; OXA-1; OXA-10; aadA; armA; arr-2; catA1; cmlA5; dfrA1; dfrA14; mphE; msrE; qacEdelta1; sul1; tet(A)
+GCA_019823915.1,,4,23,18,0,0,5,AAC(3)-IIe; AAC(6')-Ib10; APH(3'')-Ib; APH(6)-Id; CTX-M-15; CTX-M-65; FosA3; KPC-2; OXA-1; QnrB17; SHV-12; TEM-1; catII_from_Escherichia_coli_K-12; dfrA14; rmtB; sul2; tet(A)
+GCA_019927345.2,,3,9,5,0,0,4,AAC(6')-Ib10; CTX-M-15; OXA-1; QnrS1; catA1
+GCA_020911805.1,,0,3,0,0,3,0,
+GCA_022699345.1,,1,33,14,0,19,0,AAC(6')-Ib10; CTX-M-15; OXA-1; OXA-232; TEM-150; aadA2; armA; dfrA12; dfrA14; mphE; msrE; qacEdelta1; sul1; tet(D)
+GCA_030845935.1,,3,17,7,0,10,0,APH(3'')-Ib; APH(6)-Id; CMY-59; SHV-12; floR; sul2; tet(A)
+GCA_043187905.1,,3,4,3,0,1,0,CTX-M-65; KPC-230; SHV-12
+GCA_046619595.1,,1,3,0,0,0,3,
+GCA_048961795.1,,0,16,0,2,14,0,KPC-2; SHV-182
+GCA_048969025.1,,1,18,12,2,0,4,AAC(3)-IIe; AAC(6')-Ib10; APH(3'')-Ib; APH(6)-Id; CTX-M-15; KPC-2; OXA-1; QnrB17; SHV-182; TEM-1; dfrA14; sul2; tet(A)
+GCA_048969535.1,,1,17,13,0,0,4,AAC(3)-IIe; AAC(6')-Ib10; APH(3'')-Ib; APH(6)-Id; CTX-M-15; KPC-2; OXA-1; QnrB17; SHV-182; TEM-1; dfrA14; sul2; tet(A)
+GCA_050156185.1,,2,35,6,0,29,0,CTX-M-65; FosA3; KPC-2; SHV-12; TEM-1; rmtB
+GCA_057220915.1,,2,20,0,3,17,0,KPC-2; SHV-12; TEM-1
+GCA_984572925.1,,6,20,17,0,0,3,AAC(3)-IVa; APH(3'')-Ib; APH(4)-Ia; APH(6)-Id; CTX-M-15; OXA-1; QnrB17; TEM-1; aadA; aadA2; cmlA1; dfrA14; qacL; sul2; sul3; tet(A)
