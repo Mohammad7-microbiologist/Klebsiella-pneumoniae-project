@@ -1,1 +1,1 @@
-
+MOB-suite was used to classify assembled contigs as plasmid or chromosome, and each AMR gene (ABRicate/CARD) was assigned to the class of the contig carrying it. Of 400 non-core gene hits, 154 were on plasmid contigs, 28 on chromosome contigs without plasmid markers, and 218 on chromosome-labelled contigs that carry plasmid replicon markers, so their location is uncertain; these are predictions from assembled contigs.
